@@ -1,0 +1,19 @@
+.env
+.venv/
+.deps/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/downloads/
+data/checkpoints/
+coverage.json
+raw-weather/
+*.log
+.azure/
+backups/
+*.sql
+# ...but the schema migrations and Synapse scripts are source code
+!migrations/*.sql
+!synapse/*.sql
+lake/
+reports/
